@@ -1,0 +1,17 @@
+{
+  "name": "Formation DeFi — Équivalent Certificat Dauphine-PSL (100% Gratuit)",
+  "short_name": "DeFi PSL",
+  "description": "Programme complet de 54h sur 10 modules équivalent au Certificat Blockchain et Finance Décentralisée de Dauphine-PSL, avec cours détaillés, TP Python & Solidity, simulateurs DeFi, quiz, flashcards et éditeur de Whitepaper.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
